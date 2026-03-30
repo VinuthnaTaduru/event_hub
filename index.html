@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>EventHub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>🎟️ EventHub</h1>
+  <p>Browse events, book seats & manage your reservations — all in one place.</p>
+</header>
+
+
+<section id="dashboard" class="card dashboard"></section>
+<section class="filters">
+  <input type="text" id="search" placeholder="Search events..." />
+
+  <select id="categoryFilter">
+    <option value="All">All</option>
+    <option value="Music">Music</option>
+    <option value="Technology">Technology</option>
+    <option value="Food">Food</option>
+  </select>
+
+  <label>
+    <input type="checkbox" id="availableOnly" />
+    Available only
+  </label>
+</section>
+
+
+<div class="main-layout">
+  <section>
+    <h2>Events</h2>
+    <div id="events" class="grid"></div>
+  </section>
+  <section class="card bookings-panel">
+    <h3>Booking Records</h3>
+    <div id="bookings"></div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
